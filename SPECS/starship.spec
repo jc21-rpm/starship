@@ -2,7 +2,7 @@
 %global gh_user starship
 
 Name:           starship
-Version:        1.27.0
+Version:        1.28.0
 Release:        1%{?dist}
 Summary:        The cross-shell prompt for astronauts
 Group:          Applications/System
@@ -36,6 +36,9 @@ rm -rf %{buildroot}
 /usr/bin/%{name}
 
 %changelog
+* Mon Dec 7 2026 Jamie Curnow <jc@jc21.com> - 1.28.0-1
+- v1.28.0
+
 * Sun Oct 18 2026 Jamie Curnow <jc@jc21.com> - 1.27.0-1
 - v1.27.0
 
